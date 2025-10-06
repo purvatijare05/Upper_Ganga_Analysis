@@ -23,11 +23,11 @@ df = data_preprocessing(df)
 df = feature_engineering(df, add_binning=False)  # Set True if you want Elevation_Class
 
 # === Optional: Run Analysis ===
-# analyser = DataAnalysis(df)
-# analyser.univariate()                        # analyser.univariate("Elv_mean") for single column
-# analyser.multivariate.heatmap()
-# analyser.multivariate.pairplot()
-# analyser.multivariate.slope_vs_volume()
+analyser = DataAnalysis(df)
+analyser.univariate()                        # analyser.univariate("Elv_mean") for single column
+analyser.multivariate.heatmap()
+#analyser.multivariate.pairplot()
+analyser.multivariate.slope_vs_volume()
 
 # === Optional: Run Hypothesis Tests ===
 # tester = HypothesisTester(df)
