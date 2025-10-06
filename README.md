@@ -90,7 +90,7 @@ the map below is genrated by ploting the derived coordinates on an spacial graph
 The heatmap below shows the inter-feature relationships among glacier attributes.  
 A strong positive correlation was observed between **area**, **length**, and **volume**, indicating their mutual influence.
 
-![Correlation Heatmap](results/corelation.png)
+![Correlation Heatmap](results/Corelation.png)
 
 #### b) ANOVA and t-Test Results  
 Hypothesis testing confirmed that debris-covered glaciers have significantly different mean volumes compared to clean-ice glaciers.
@@ -109,13 +109,13 @@ Hypothesis testing confirmed that debris-covered glaciers have significantly dif
 
 ![Slope Mean](results/Slope_mean.png)
 
-#### a) Slope vs Volume  
+#### c) Slope vs Volume  
 
 ![Slope vs Volume](results/SlopeVsVolume.png)
 
-#### b) Thickness  
+#### d) Thickness  
 
-![Thickness](results/comparison_plot.png)
+! [Thickness](results/thickness.png)
 ---
 
 ###  3. Model Performance  
