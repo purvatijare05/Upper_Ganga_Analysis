@@ -81,6 +81,7 @@ Analytical insights highlight which parameters most influence glacier volume, su
 <p align="justify">
 The results highlight the statistical behavior of glaciers in the Upper Ganga Basin and the performance of the developed prediction model. Visual analyses such as covariance matrices, heatmaps, and comparison plots reveal strong correlations between morphological parameters (area, slope, aspect) and glacier volume.
 </p>
+
 ### Map gentated 
 the map below is genrated by ploting the derived coordinates on an spacial graph
 ![Map Plotted](results/map.png)
@@ -114,8 +115,8 @@ Hypothesis testing confirmed that debris-covered glaciers have significantly dif
 ![Slope vs Volume](results/SlopeVsVolume.png)
 
 #### d) Thickness  
+![Thickness](results/thickness.png)
 
-! [Thickness](results/thickness.png)
 ---
 
 ###  3. Model Performance  
